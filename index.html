@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbearia Vision - Início</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">BARBEARIA VISION</div>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="cortes.html">Cortes</a></li>
+        <li><a href="#precos">Preços</a></li>
+        <li><a href="#agendamento">Agendamento</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>BARBEARIA VISION</h1>
+    <p>Seu estilo, nossa visão. Cortes modernos e atendimento de qualidade.</p>
+  </section>
+
+  <div class="promo">
+    🎉 PROMOÇÃO: Combo Cabelo + Barba por apenas R$ 70 (economia de R$ 10)! Válido esta semana.
+  </div>
+
+  <div class="container">
+    <section>
+      <h2>Escolha seu serviço</h2>
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="todos">Todos</button>
+        <button class="filter-btn" data-filter="cabelo">Cabelo</button>
+        <button class="filter-btn" data-filter="barba">Barba</button>
+        <button class="filter-btn" data-filter="combos">Combos</button>
+      </div>
+      <div class="services-grid" id="services-grid">
+        <!-- Serviços carregados via JS -->
+      </div>
+      <p style="text-align: center; margin-top: 2rem;">
+        <a href="cortes.html" style="color: #d4af37; font-weight: 600; text-decoration: none;">Ver todos os tipos de cortes de cabelo →</a>
+      </p>
+    </section>
+
+    <section id="precos">
+      <h2>Tabela de Preços</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Serviço</th>
+            <th>Preço</th>
+            <th>Duração</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Mid Fade</td>
+            <td>R$ 55</td>
+            <td>45 min</td>
+          </tr>
+          <tr>
+            <td>Low Fade</td>
+            <td>R$ 50</td>
+            <td>40 min</td>
+          </tr>
+          <tr>
+            <td>Nevou</td>
+            <td>R$ 60</td>
+            <td>50 min</td>
+          </tr>
+          <tr>
+            <td>Luzes</td>
+            <td>R$ 120</td>
+            <td>90 min</td>
+          </tr>
+          <tr>
+            <td>Barba Completa</td>
+            <td>R$ 35</td>
+            <td>25 min</td>
+          </tr>
+          <tr>
+            <td>Barba + Desenho</td>
+            <td>R$ 45</td>
+            <td>30 min</td>
+          </tr>
+          <tr>
+            <td>Combo Cabelo + Barba</td>
+            <td>R$ 80</td>
+            <td>70 min</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="agendamento">
+      <h2>Agendamento</h2>
+      <form id="agendamento-form">
+        <div class="form-group">
+          <label for="nome">Nome completo</label>
+          <input type="text" id="nome" required>
+        </div>
+        <div class="form-group">
+          <label for="telefone">Telefone / WhatsApp</label>
+          <input type="tel" id="telefone" required>
+        </div>
+        <div class="form-group">
+          <label for="servico">Serviço</label>
+          <select id="servico" required>
+            <option value="">Selecione</option>
+            <option value="mid-fade">Mid Fade - R$ 55</option>
+            <option value="low-fade">Low Fade - R$ 50</option>
+            <option value="nevou">Nevou - R$ 60</option>
+            <option value="luzes">Luzes - R$ 120</option>
+            <option value="barba">Barba - R$ 35</option>
+            <option value="combo">Combo Cabelo + Barba - R$ 80</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="data">Data</label>
+          <input type="date" id="data" required>
+        </div>
+        <div class="form-group">
+          <label for="horario">Horário</label>
+          <select id="horario" required>
+            <option value="">Selecione</option>
+            <option value="09:00">09:00</option>
+            <option value="10:00">10:00</option>
+            <option value="11:00">11:00</option>
+            <option value="14:00">14:00</option>
+            <option value="15:00">15:00</option>
+            <option value="16:00">16:00</option>
+            <option value="17:00">17:00</option>
+            <option value="18:00">18:00</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="obs">Observações</label>
+          <textarea id="obs" rows="3"></textarea>
+        </div>
+        <button type="submit">Agendar agora</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Horários de Funcionamento</h2>
+      <div class="hours">
+        <div class="hour-item">
+          <strong>Segunda a Sexta</strong><br>09:00 - 19:00
+        </div>
+        <div class="hour-item">
+          <strong>Sábado</strong><br>09:00 - 18:00
+        </div>
+        <div class="hour-item">
+          <strong>Domingo</strong><br>Fechado
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Barbearia Vision. Todos os direitos reservados.</p>
+    <p>Rua Exemplo, 123 - Centro | (11) 99999-9999</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
